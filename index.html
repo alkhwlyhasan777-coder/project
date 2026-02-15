@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en" >
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com/">
+    <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+    <link rel="stylesheet" href='./css/style.css'>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css">
+    <title>New Vista</title>
+    <style>
+    .parent {
+    position: relative;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-family: Helvetica Neue, Helvetica, Arial, sans-serif;
+    font-size: 14px;
+    color: #fff;
+
+    margin: 0;
+    padding: 0;
+
+    background-color: transparent;
+}
+.swiper {
+    width: 500px;
+    height: 240px;
+}
+
+.swiper-slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+@media (max-width: 768px) {
+    .swiper-slide img {
+    width: 270px;
+    height: 130px;
+    }
+    .swiper {
+        margin: 0 auto;
+        border:none;
+        width: 220px;
+        height: 130px;
+        overflow: hidden;
+    }
+}
+
+    </style>
+</head>
+
+<body >
+    <!-- header-->
+        <header class="">
+            <div class="header d-flex">
+                <div class="logo">
+                    <img src="./image/img/new-logo.png" alt="">
+                </div>
+                <nav class="nav" >
+                    <ul class="nav-links d-flex">
+                        <li> <a href="./index.html"    >  Home       </a>  </li>
+                        <li class="main-dropdown">  <a href="#services">  Services   </a> 
+                            <ul class="dropdown">
+                                <li><a href="./service/government.html">Government Documents</a></li>
+                                <li><a href="./service/passport.html">Passport</a></li>
+                                <li><a href="./service/visas.html">Visas</a></li>
+                                <li><a href="./service/hotel.html">Hotel Booking</a></li>
+                                <li><a href="./service/flight.html">Flight Booking</a></li>
+                                <li><a href="./service/tasahel.html">Tasahel Booking</a></li>
+                            </ul> 
+                        </li>
+                        <li>   <a href="./about.html"   >  About      </a>  </li>
+                        <li>   <a href="./contact.html" >  Contact us </a>  </li>
+                    </ul>
+                </nav>
+                <i class="bi bi-list header-list" id="menuToggle"></i>
+            </div>
+        </header>
+        <nav class=" nav-links nav-links-hidd" id="mobileNav">
+            <div class="title-nav-hidden">
+                <div class="icon-section">
+                    <span>Section</span>
+                    <img src="./image/img/app.png" alt="image">
+                </div>
+            </div>
+            <ul>
+                <li> 
+                    <a href="./index.html"    >  Home       </a>  
+                </li>
+                <li class="main-dropdown">  <a href="#services">   </a>  </li>
+                <li><a href="./service/government.html">Government Documents</a></li>
+                <li><a href="./service/passport.html">Passport</a></li>
+                <li><a href="./service/visas.html">Visas</a></li>
+                <li><a href="./service/hotel.html">Hotel Booking</a></li>
+                <li><a href="./service/flight .html">Flight Booking</a></li>
+                <li><a href="./service/tasahel.html">Tasahel Booking</a></li>
+                <li><hr class="hr-tow"></li>
+                <li>  <a href="./contact.html" >  Contact us </a> </li>
+                <li>  <a href="./about.html"   >  About      </a> </li>
+                
+            </ul>
+        </nav>
+        <section class="home home-index ">
+            <div class="home-text">
+                <h1>New Vista </h1>
+                <p>Tourist and Governmental services</p>
+            </div>
+            <div class="services">
+                <div class="services-track">
+                    <div class="service">
+                        <a href="./service/passport.html">
+                            <span>Passpor</span>
+                            <img src="./image/home/icon/passport.png" alt="">
+                        </a>
+                    </div>
+                    <div class="service ">
+                        <a href="./service/visas.html">
+                            <span>Visas</span>
+                            <img src="./image/img/document.png" alt="image">
+                        </a>
+                    </div>
+                    <div class="service">
+                        <a href="./service/hotel.html">
+                            <span>Hotels reservation</span>
+                            <img src="./image/home/icon/hotel.png" alt="image">
+                        </a>
+                    </div>
+                    <div class="service">
+                        <a href="./service/government.html">
+                            <span>Government documents</span>
+                            <img src="./image/home/icon/approved.png" alt="image">
+                        </a>
+                    </div>
+                    <div class="service">
+                        <a href="./service/tasahel.html">
+                            <span>Tasahel Booking</span>
+                            <img src="./image/home/icon/embassy.png" alt="image">
+                        </a>
+                    </div> 
+                    <div class="service">
+                        <a href="./service/flight .html">
+                            <span>Flight Booking</span>
+                            <img src="./image/home/icon/plane.png" alt="image">
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+
+        </section>
+    <!-- header-->
+    <!-- home -->
+    <div class="container">
+        <div class="content-service">
+            <div class="serv">
+                <img src="./image/home/icon/earth-globe.png" alt="">
+                <h3>Explore the world</h3>
+                <p>
+                    Discover the magic of new adventures and unforgettable memories with us. 
+                    We are here to help you every step of your journey, ensuring a smooth and memorable experience.
+                    Escape the routine and discover a new world of possibilities with us.
+                </p>
+            </div> 
+            <div class="serv">
+                <img src="./image/home/icon/collaborate.png" alt="">
+                <h3>Your comfort is important to us</h3>
+                <p>
+                    Discover the magic of new adventures and unforgettable memories with us. 
+                    We are here to help you every step of your journey, ensuring a smooth and memorable experience.
+                    Escape the routine and discover a new world of possibilities with us.
+                </p>
+            </div> 
+            <div class="serv">
+                <img src="./image/home/icon/money.png" alt="">
+                <h3>Best price</h3>
+                <p>                    
+                    We prioritize your satisfaction by offering the most competitive rates, 
+                    ensuring you have a pleasant experience              
+                </p>
+            </div>
+        </div>
+    </div>
+    <div class="book-now">
+        <div class="content-book">
+            <div class="image">
+                <img src="./image/home/illstratur/hotel-illustration.svg" alt="image">
+            </div>
+            <div class="text">
+                <p>
+                    Escape the routine and discover a new adventure in your dream <span>destination</span>. 
+                    Book the perfect hotel and let your stay be a memory to be cherished forever. 
+                    Book now!
+                </p>
+                <button>Book Now</button>
+            </div>
+        </div>
+    </div>
+    <div class="book-now  ">
+        <div class="content-book book-tow">
+            <div class="text text-tow">
+                <img src="./image/home/icon/blob.svg" alt="">
+                <p>
+                    Discover new adventures and unforgettable experiences. 
+                    <span>New Vista</span> will make your dreams come true.
+                    Choose your destination and let us take care of the rest!
+                </p>
+                <button>Book Now</button>
+            </div>
+            <div class="image">
+                <img src="./image/home/illstratur/flight-illustration.svg" alt="image">
+            </div>
+        </div>
+    </div>
+    <div class="book-now">
+        <div class="content-book">
+            <div class="parent">
+                <div class="swiper mySwiper">
+                    <div class="swiper-wrapper">
+                    <div class="swiper-slide"><img src="./image/home/photo/mahamed-abdallah.png" alt=""></div>
+                    <div class="swiper-slide"><img src="./image/home/photo/osama-seif.png" alt="image"></div>
+                    <div class="swiper-slide"><img src="./image/home/photo/nour-ahmed (1).png" alt="image"></div>
+                    <div class="swiper-slide"><img src="./image/home/photo/nour-ahmed.png" alt="image"></div>
+                    <div class="swiper-slide"><img src="./image/home/photo/osama-seif.png" alt="image"></div>
+                    <div class="swiper-slide"><img src="./image/home/photo/taha-hassan.png" alt="image"></div>
+                    </div>
+                </div>
+            </div>
+            <div class="text">
+                <span>Some of our customers' opinions</span>
+                <p class="privet">
+                    At New Vista, we prioritize our customers' comfort and strive to create a comfortable and distinctive environment for them. We aim to deliver 
+                    top-notch services and ensure a memorable experience for all our clients.
+                </p>
+                <button>Book Now</button>
+            </div>
+        </div>
+    </div>
+    <div class="center">
+        <h2>Visa Requirements</h2>
+    </div>
+    <div class="container">
+        <div class="content-service">
+            <div class="serv serv-tow">
+                <img src="./image/img/cursor.png" alt="">
+                <h3> Schedule a meeting with the embassy</h3>
+                <p>
+                    Fill out and send the necessary visa forms professionally,
+                    then schedule a meeting with the embassy.
+                </p>
+            </div> 
+            <div class="serv serv-tow">
+                <img src="./image/img/document(1).png" alt="">
+                <h3>Prepare your documents</h3>
+                <p>Gather and translate all necessary documents to apply, authenticate and certify the visa.</p>
+            </div> 
+            <div class="serv serv-tow">
+                <img src="./image/img/travel-and-tourism.png" alt="">
+                <h3>Prepare for your travel</h3>
+                <p>Get ready for your dream travel by preparing all visa documents, such as residence permit, photos, and travel insurance.</p>
+            </div>
+        </div>
+            <button>More</button>
+    </div>
+    <div class="book-now">
+        <div class="content-book">
+            <div class="text">
+                <p>
+                    Save all your official documents with <span> New Vista</span>. 
+                    Maintain your peace of mind as we handle all your government transactions, saving you time and effort. 
+                    We'll meet you at your preferred time and location.
+                </p>
+                <button>Moer</button>
+            </div>
+            <div class="image">
+                <img src="./image/home/illstratur/documents-illustration.svg" alt="image">
+            </div>
+        </div>
+    </div>
+    <div class="book-now  ">
+        <div class="content-book book-tow">
+            <div class="image">
+                <img src="./image/home/illstratur/flight-illustration.svg" alt="image">
+            </div>
+            <div class="text text-tow right">
+                <img src="./image/home/icon/blob.svg" alt="">
+                <div class="text">
+                    <p>
+                        Don't let your dream travel plans be delayed. Book your own visa today and start planning your perfect <span>journey</span>.
+                        Confirm your passport details and prepare to have an unforgettable adventure!
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <footer>
+        <div class="footer">
+            <div class="info">
+                <p class="paragarph">
+                    New Vista is a company specializing in hotel reservation, 
+                    flight reservations and clearance of government documents And visas, I
+                    n addition to Many other services. 
+                    Let's help you achieve unwilling trips and unforgettable experiences.
+                </p>
+                <p>Tax Number : 760-426-686</p>
+                <p>
+                    "Contact: "
+                    <a href="tel:+2010394122">01032456122</a>
+                    "&nbsp;&nbsp;"
+                    <a href="tel:+2010018806">01045018806</a>
+                </p>
+                <a href="mailto:newvista65@gmail.com">newvista65@gmail.com</a>
+            </div>
+            <div class="link">
+                <h4>Sections :</h4>
+                <ul>
+                    <li>
+                        <a href="./about.html">About</a>
+                    </li>
+                    <li>
+                        <a href="./contact.html">Contact us</a>
+                    </li>
+                </ul>
+            </div>
+            <div class="payment-methods">
+                <h4>Payment methods :</h4>
+                <div class="payment">
+                    <a href="#"><img src="./image/home/footer/1.png" alt="image"></a>
+                    <a href="#"><img src="./image/home/footer/2.png" alt="image"></a>
+                    <a href="#"><img src="./image/home/footer/3.png" alt="image"></a>
+                    <a href="#"><img src="./image/home/footer/4.png" alt="image"></a>
+                    <a href="#"><img src="./image/home/footer/5.png" alt="image"></a>
+                    <a href="#"><img src="./image/home/footer/6.png" alt="image"></a>
+                </div>
+                <div class="social">
+                    <div>
+                        <a href="#"><img src="./image/home/icon/facebook.png" alt="link"></a>
+                        <a href="#"><img src="./image/home/icon/instagram.png" alt="link"></a>
+                        <a href="#"><img src="./image/home/icon/whatsapp.png" alt="link"></a>
+                        <a href="#"><img src="./image/home/icon/youtube.png" alt="link"></a>
+                        <a href="#"><img src="./image/home/icon/tiktok.png" alt="link"></a>
+                    </div>
+                    <h4>: Follow us on</h4>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>
+                All rights reserved to New Vista © 
+                <span>${currentYear}</span>
+            </p>
+        </div>
+        
+    </footer>
+    <!-- home -->
+    <script src="./javascript/style.js"></script>
+    <script src="./javascript/style-flight.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/locomotive-scroll/bundled/locomotive-scroll.min.js"></script>
+    <script>
+        const locomotiveScroll = new LocomotiveScroll();
+    </script>
+    <script>
+        var swiper = new Swiper(".mySwiper", {
+        effect: "cards",
+        grabCursor: true,
+        });
+    </script>
+</body>
+</html>

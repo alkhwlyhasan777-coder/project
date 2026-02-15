@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com/">
+    <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+    <link rel="stylesheet" href='../css/style.css'>
+    <title>New Vista</title>
+</head>
+<body>
+    <!-- header-->
+    <header class="">
+        <div class="header d-flex">
+            <div class="logo">
+                <img src="../image/img/new-logo.png" alt="">
+            </div>
+            <nav class="nav" >
+                <ul class="nav-links d-flex">
+                    <li> <a href="../index.html"    >  Home       </a>  </li>
+                    <li class="main-dropdown">  <a href="#services">  Services   </a> 
+                        <ul class="dropdown">
+                            <li><a href="../service/government.html">Government Documents</a></li>
+                            <li><a href="../service/passport.html">Passport</a></li>
+                            <li><a href="../service/visas.html">Visas</a></li>
+                            <li><a href="../service/hotel.html">Hotel Booking</a></li>
+                            <li><a href="../service/flight .html">Flight Booking</a></li>
+                            <li><a href="../service/tasahel.html">Tasahel Booking</a></li>
+                        </ul> 
+                    </li>
+                    <li>   <a href="../about.html"   >  About      </a>  </li>
+                    <li>   <a href="../contact.html" >  Contact us </a>  </li>
+                </ul>
+            </nav>
+            <i class="bi bi-list header-list" id="menuToggle"></i>
+        </div>
+    </header>
+    <nav class=" nav-links nav-links-hidd" id="mobileNav">
+        <div class="title-nav-hidden">
+            <div class="icon-section">
+                <span>Section</span>
+                <img src="../image/img/app.png" alt="image">
+            </div>
+        </div>
+        <ul>
+            <li> 
+                <a href="../index.html"    >  Home       </a>  
+            </li>
+            <li><a href="../service/government.html">Government Documents</a></li>
+            <li><a href="../service/passport.html">Passport</a></li>
+            <li><a href="../service/visas.html">Visas</a></li>
+            <li><a href="../service/hotel.html">Hotel Booking</a></li>
+            <li><a href="../service/flight .html">Flight Booking</a></li>
+            <li><a href="../service/tasahel.html">Tasahel Booking</a></li>
+            <li><hr class="hr-tow"></li>
+            <li>  <a href="../contact.html" >  Contact us </a> </li>
+            <li>  <a href="../about.html"   >  About      </a> </li>
+            
+        </ul>
+    </nav>
+    <section class="home passport">
+    </section>
+    <div class="head-government">
+        <h4>Get your visa, and enjoy your trips around the world!</h4>
+        <p>
+            
+            Are you planning to visit another country? Whether for tourism, study, or <br>
+            work? "New Vista" here to make you prepare your visa.
+        </p>
+    </div>
+    <form action="#" method="post" class="form">
+        <input class="child name" type="text" placeholder="Fullname">
+        <div class="phone-addres">
+            <input class="child phone" type="number" placeholder="Phone">
+            <input class="child addre" type="text" id="address"placeholder="Street address / neighborhood ">
+        </div>
+        <div class="select-box ">
+            <label for="services" class="label">rr</label>
+            <select name="service" class="child"  id="services">
+                <option value="" disabled selected>Choose a passport type</option>
+                    <option value="Birth Certificates">Normal passport</option>
+                    <option value="Death Certificates">Urgent passport</option>
+                    <option value="Marriage Certificates">Immediate passport</option>
+            </select>
+        </div>        
+        <button type="button" id="submit" onclick="check()" class="btn-submit">Confirm Booking</button>
+    </form>
+    
+    <div class="govern-document">
+        <h2>The most powerful passports in the world</h2>
+        <div class="document">
+            <div class="services services-passpor">
+                <div class="services-track">
+                    <div class="service service-govern">
+                        <a href="#">
+                            <div class="contry">
+                                <p>United kingdom<br> Rank: 1</p>
+                                <img src="../image/passpor/Country/uk.svg" alt="image">
+                            </div>
+                            <img src="../image/passpor/uk.png" alt="passpor">
+                        </a>
+                    </div>
+                    <div class="service service-govern">
+                        <a href="#">
+                            <div class="contry">
+                                <p>Sweden<br> Rank: 2</p>
+                                <img src="../image/passpor/Country/sweden.svg" alt="image">
+                            </div>
+                            <img src="../image/passpor/sweden.png" alt="passpor">
+                        </a>
+                    </div>
+                    <div class="service service-govern">
+                        <a href="#">
+                            <div class="contry">
+                                <p>Spain<br> Rank: 3</p>
+                                <img src="../image/passpor/Country/spain.svg" alt="image">
+                            </div>
+                            <img src="../image/passpor/spain.png" alt="passpor">
+                        </a>
+                    </div>
+                    <div class="service service-govern">
+                        <a href="#">
+                            <div class="contry">
+                                <p>Singapore<br> Rank: 4</p>
+                                <img src="../image/passpor/Country/singapore.svg" alt="image">
+                            </div>
+                            <img src="../image/passpor/singapore.png" alt="passpor">
+                        </a>
+                    </div>
+                    <div class="service service-govern">
+                        <a href="#">
+                            <div class="contry">
+                                <p>South Korea<br> Rank: 5</p>
+                                <img src="../image/passpor/Country/south-korea.svg" alt="image">
+                            </div>
+                            <img src="../image/passpor/south-korea.png" alt="passpor">
+                        </a>
+                    </div>
+                    <div class="service service-govern">
+                        <a href="#">
+                            <div class="contry">
+                                <p>Finland <br> Rank: 6</p>
+                                <img src="../image/passpor/Country/finland.svg" alt="image">
+                            </div>
+                            <img src="../image/passpor/finland.png" alt="passpor">
+                        </a>
+                    </div>
+                    <div class="service service-govern">
+                        <a href="#">
+                            <div class="contry">
+                                <p>France<br> Rank: 7</p>
+                                <img src="../image/passpor/Country/france.svg" alt="image">
+                            </div>
+                            <img src="../image/passpor/france.png" alt="passpor">
+                        </a>
+                    </div>
+                    <div class="service service-govern">
+                        <a href="#">
+                            <div class="contry">
+                                <p>Germany <br> Rank: 8</p>
+                                <img src="../image/passpor/Country/germany.svg" alt="image">
+                            </div>
+                            <img src="../image/passpor/finland.png" alt="passpor">
+                        </a>
+                    </div>
+                    <div class="service service-govern">
+                        <a href="#">
+                            <div class="contry">
+                                <p>Italy <br> Rank: 9</p>
+                                <img src="../image/passpor/Country/italy.svg" alt="image">
+                            </div>
+                            <img src="../image/passpor/italy (1).png" alt="passpor">
+                        </a>
+                    </div>
+                    <div class="service service-govern">
+                        <a href="#">
+                            <div class="contry">
+                                <p>Japan <br> Rank: 10</p>
+                                <img src="../image/passpor/Country/japan.svg" alt="image">
+                            </div>
+                            <img src="../image/passpor/japan.png" alt="passpor">
+                        </a>
+                    </div> 
+                    <div class="service service-govern">
+                        <a href="#">
+                            <div class="contry">
+                                <p>Netherland <br> Rank: 11</p>
+                                <img src="../image/passpor/Country/netherland.svg" alt="image">
+                            </div>
+                            <img src="../image/passpor/netherland.png" alt="passpor">
+                        </a>
+                    </div> 
+                </div>
+            </div>
+        </div>
+    </div>
+    <footer>
+        <div class="footer">
+            <div class="info">
+                <p class="paragarph">
+                    New Vista is a company specializing in hotel reservation, 
+                    flight reservations and clearance of government documents And visas, I
+                    n addition to Many other services. 
+                    Let's help you achieve unwilling trips and unforgettable experiences.
+                </p>
+                <p>Tax Number : 760-426-686</p>
+                <p>
+                    "Contact: "
+                    <a href="tel:+2010394122">01032456122</a>
+                    "&nbsp;&nbsp;"
+                    <a href="tel:+2010018806">01045018806</a>
+                </p>
+                <a href="mailto:newvista65@gmail.com">newvista65@gmail.com</a>
+            </div>
+            <div class="link">
+                <h4>Sections :</h4>
+                <ul>
+                    <li>
+                        <a href="./about.html">About</a>
+                    </li>
+                    <li>
+                        <a href="./contact.html">Contact us</a>
+                    </li>
+                </ul>
+            </div>
+            <div class="payment-methods">
+                <h4>Payment methods :</h4>
+                <div class="payment">
+                    <a href="#"><img src="../image/home/footer/1.png" alt="image"></a>
+                    <a href="#"><img src="../image/home/footer/2.png" alt="image"></a>
+                    <a href="#"><img src="../image/home/footer/3.png" alt="image"></a>
+                    <a href="#"><img src="../image/home/footer/4.png" alt="image"></a>
+                    <a href="#"><img src="../image/home/footer/5.png" alt="image"></a>
+                    <a href="#"><img src="../image/home/footer/6.png" alt="image"></a>
+                </div>
+                <div class="social">
+                    <div>
+                        <a href="#"><img src="../image/home/icon/facebook.png" alt="link"></a>
+                        <a href="#"><img src="../image/home/icon/instagram.png" alt="link"></a>
+                        <a href="#"><img src="../image/home/icon/whatsapp.png" alt="link"></a>
+                        <a href="#"><img src="../image/home/icon/youtube.png" alt="link"></a>
+                        <a href="#"><img src="../image/home/icon/tiktok.png" alt="link"></a>
+                    </div>
+                    <h4>: Follow us on</h4>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>
+                All rights reserved to New Vista © 
+                <span>${currentYear}</span>
+            </p>
+        </div>
+        
+    </footer>
+    <div class="success">
+        <img src="../image/govern/correct.png" alt="">
+        <h2>Your request was successfully <br> registered!</h2>
+        <span>we will contact you as soon as possible</span>
+        <button type="button" class="confirmss">Confirm</button>
+    </div>
+    <!-- home -->
+    <script src="../javascript/style.js"></script>
+</body>
+</html>

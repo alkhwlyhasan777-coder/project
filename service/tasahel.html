@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com/">
+    <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+    <link rel="stylesheet" href='../css/style.css'>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"/>
+    <title>New Vista</title>
+    <style>
+.swip {
+    position: relative;
+    height: 100%;
+}
+.swip {
+    background: #f8e2e200;
+    font-family: Helvetica Neue, Helvetica, Arial, sans-serif;;
+    margin: 2rem;
+    padding: 0;
+}
+.swiper-slide {
+        background-position: center;
+        background-size: cover;
+        width: 300px;
+        height: 300px;
+}
+.swiper-slide img {
+        display: block;
+        width: 100%;
+    }
+    </style>
+</head>
+<body>
+    <!-- header-->
+    <header class="">
+        <div class="header d-flex">
+            <div class="logo">
+                <img src="../image/img/new-logo.png" alt="">
+            </div>
+            <nav class="nav" >
+                <ul class="nav-links d-flex">
+                    <li> <a href="../index.html"    >  Home       </a>  </li>
+                    <li class="main-dropdown">  <a href="#services">  Services   </a> 
+                        <ul class="dropdown">
+                            <li><a href="../service/government.html">Government Documents</a></li>
+                            <li><a href="../service/passport.html">Passport</a></li>
+                            <li><a href="../service/visas.html">Visas</a></li>
+                            <li><a href="../service/hotel.html">Hotel Booking</a></li>
+                            <li><a href="../service/flight .html">Flight Booking</a></li>
+                            <li><a href="../service/tasahel.html">Tasahel Booking</a></li>
+                        </ul> 
+                    </li>
+                    <li>   <a href="../about.html"   >  About      </a>  </li>
+                    <li>   <a href="../contact.html" >  Contact us </a>  </li>
+                </ul>
+            </nav>
+            <i class="bi bi-list header-list" id="menuToggle"></i>
+        </div>
+    </header>
+    <nav class=" nav-links nav-links-hidd" id="mobileNav">
+        <div class="title-nav-hidden">
+            <div class="icon-section">
+                <span>Section</span>
+                <img src="../image/img/app.png" alt="image">
+            </div>
+        </div>
+        <ul>
+            <li> 
+                <a href="../index.html"    >  Home       </a>  
+            </li>
+            <li><a href="../service/government.html">Government Documents</a></li>
+            <li><a href="../service/passport.html">Passport</a></li>
+            <li><a href="../service/visas.html">Visas</a></li>
+            <li><a href="../service/hotel.html">Hotel Booking</a></li>
+            <li><a href="../service/flight .html">Flight Booking</a></li>
+            <li><a href="../service/tasahel.html">Tasahel Booking</a></li>
+            <li><hr class="hr-tow"></li>
+            <li>  <a href="../contact.html" >  Contact us </a> </li>
+            <li>  <a href="../about.html"   >  About      </a> </li>
+            
+        </ul>
+    </nav>
+    <section class="home passport tasahel flight">
+    </section>
+    <div class="head-government">
+        <h4>Book the embassy's appointment with New Vista!</h4>
+        <p>
+            Let's help you prepare your papers and prepare for the appointment of the embassy
+        </p>
+    </div>
+    <form action="#" method="post" class="form">
+        <input class="child name" type="text" placeholder="Fullname">
+        <div class="phone-addres">
+            <input class="child addre" type="text" id="address"placeholder="Street address / neighborhood ">
+            <input class="child phone" type="number" placeholder="Phone">
+        </div>
+        <div class="phone-addres">
+            <input class="child leav" type="date" id="" placeholder="Leaving Date" >
+            <input class="child arriv" type="date"  placeholder="Arrival Date">
+        </div>
+        <button type="button" id="submit" onclick="check()" class="btn-submit">Confirm Booking</button>
+    </form>
+    
+    <div class="govern-document">
+            <h2>Some Egypt's foreign embassies</h2>
+            <div class="swip">
+                <div class="swiper mySwiper">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide">
+                            <img src="https://swiperjs.com/demos/images/nature-1.jpg" alt="image" />
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="https://swiperjs.com/demos/images/nature-2.jpg" alt="image" />
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="https://swiperjs.com/demos/images/nature-3.jpg" alt="image"/>
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="https://swiperjs.com/demos/images/nature-4.jpg" alt="image"/>
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="https://swiperjs.com/demos/images/nature-5.jpg" alt="image"/>
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="https://swiperjs.com/demos/images/nature-6.jpg" alt="image"/>
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="https://swiperjs.com/demos/images/nature-7.jpg" alt="image"/>
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="https://swiperjs.com/demos/images/nature-8.jpg" alt="image"/>
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="https://swiperjs.com/demos/images/nature-5.jpg" alt="image"/>
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="https://swiperjs.com/demos/images/nature-1.jpg" alt="image" />
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="https://swiperjs.com/demos/images/nature-2.jpg" alt="image" />
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="https://swiperjs.com/demos/images/nature-3.jpg" alt="image"/>
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="https://swiperjs.com/demos/images/nature-4.jpg" alt="image"/>
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="https://swiperjs.com/demos/images/nature-5.jpg" alt="image"/>
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="https://swiperjs.com/demos/images/nature-6.jpg" alt="image"/>
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="https://swiperjs.com/demos/images/nature-7.jpg" alt="image"/>
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="https://swiperjs.com/demos/images/nature-8.jpg" alt="image"/>
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="https://swiperjs.com/demos/images/nature-5.jpg" alt="image"/>
+                        </div>
+                    </div>
+                    <div class="swiper-pagination"></div>
+                </div>
+            </div>
+    </div>
+
+    <footer>
+        <div class="footer">
+            <div class="info">
+                <p class="paragarph">
+                    New Vista is a company specializing in hotel reservation, 
+                    flight reservations and clearance of government documents And visas, I
+                    n addition to Many other services. 
+                    Let's help you achieve unwilling trips and unforgettable experiences.
+                </p>
+                <p>Tax Number : 760-426-686</p>
+                <p>
+                    "Contact: "
+                    <a href="tel:+2010394122">01032456122</a>
+                    "&nbsp;&nbsp;"
+                    <a href="tel:+2010018806">01045018806</a>
+                </p>
+                <a href="mailto:newvista65@gmail.com">newvista65@gmail.com</a>
+            </div>
+            <div class="link">
+                <h4>Sections :</h4>
+                <ul>
+                    <li>
+                        <a href="./about.html">About</a>
+                    </li>
+                    <li>
+                        <a href="./contact.html">Contact us</a>
+                    </li>
+                </ul>
+            </div>
+            <div class="payment-methods">
+                <h4>Payment methods :</h4>
+                <div class="payment">
+                    <a href="#"><img src="../image/home/footer/1.png" alt="image"></a>
+                    <a href="#"><img src="../image/home/footer/2.png" alt="image"></a>
+                    <a href="#"><img src="../image/home/footer/3.png" alt="image"></a>
+                    <a href="#"><img src="../image/home/footer/4.png" alt="image"></a>
+                    <a href="#"><img src="../image/home/footer/5.png" alt="image"></a>
+                    <a href="#"><img src="../image/home/footer/6.png" alt="image"></a>
+                </div>
+                <div class="social">
+                    <div>
+                        <a href="#"><img src="../image/home/icon/facebook.png" alt="link"></a>
+                        <a href="#"><img src="../image/home/icon/instagram.png" alt="link"></a>
+                        <a href="#"><img src="../image/home/icon/whatsapp.png" alt="link"></a>
+                        <a href="#"><img src="../image/home/icon/youtube.png" alt="link"></a>
+                        <a href="#"><img src="../image/home/icon/tiktok.png" alt="link"></a>
+                    </div>
+                    <h4>: Follow us on</h4>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>
+                All rights reserved to New Vista © 
+                <span>${currentYear}</span>
+            </p>
+        </div>
+        
+    </footer>
+    <div class="success">
+        <img src="../image/govern/correct.png" alt="">
+        <h2>Your request was successfully <br> registered!</h2>
+        <span>we will contact you as soon as possible</span>
+        <button type="button" class="confirmss">Confirm</button>
+    </div>
+    <!-- home -->
+    <script src="../javascript/style.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <script>
+        var swiper = new Swiper(".mySwiper", {
+            effect: "coverflow",
+            grabCursor: true,
+            centeredSlides: true,
+            slidesPerView: "auto",
+            coverflowEffect: {
+            rotate: 50,
+            stretch: 0,
+            depth: 100,
+            modifier: 1,
+            slideShadows: true,
+            },
+            pagination: {
+                el: ".swiper-pagination",
+            },
+        });
+    </script>
+</body>
+</html>
