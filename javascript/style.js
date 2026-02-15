@@ -108,45 +108,45 @@ mainDropdown.addEventListener("click", () => {
     window.scrollTo(0);
 })
 /////////////////////////////////////
-// function animate() {
+
         
-    // const track = document.querySelector(".services-track");
-    // track.innerHTML += track.innerHTML;
+    const track = document.querySelector(".services-track");
+    track.innerHTML += track.innerHTML;
     
-    // const cards = document.querySelectorAll(".services-track .service");
+    const cards = document.querySelectorAll(".services-track .service");
     
-    // let speed = 1;        // سرعة الحركة
-    // let position = 0;
-    // let pauseTime = 1000; // مدة الوقفة
-    // let isPaused = false;
+    let speed = 1;        // سرعة الحركة
+    let position = 0;
+    let pauseTime = 1000; // مدة الوقفة
+    let isPaused = false;
+    function animate() {
+    // حساب عرض الكارت الحقيقي + الجاب
+    const gap = 20; // نفس قيمة gap في CSS
+    const cardWidth = cards[0].offsetWidth + ( gap);
     
-    // // حساب عرض الكارت الحقيقي + الجاب
-    // const gap = 20; // نفس قيمة gap في CSS
-    // const cardWidth = cards[0].offsetWidth + ( gap);
-    
-    // const totalWidth = track.scrollWidth / 2;
+    const totalWidth = track.scrollWidth / 2;
     
     
-    //     if (!isPaused) {
-    //         position -= speed;
-    //         track.style.transform = `translateX(${position}px)`;
-    //     }
+        if (!isPaused) {
+            position -= speed;
+            track.style.transform = `translateX(${position}px)`;
+        }
     
-    //     // الوقوف عند كل كارت بالظبط
-    //     if (Math.abs(position) % cardWidth < speed && !isPaused) {
-    //         isPaused = true;
+        // الوقوف عند كل كارت بالظبط
+        if (Math.abs(position) % cardWidth < speed && !isPaused) {
+            isPaused = true;
     
-    //         setTimeout(() => {
-    //             isPaused = false;
-    //         }, pauseTime);
-    //     }
+            setTimeout(() => {
+                isPaused = false;
+            }, pauseTime);
+        }
     
-    //     // إعادة التعيين بدون أي فجوة
-    //     if (Math.abs(position) >= totalWidth) {
-    //         position = 0;
-    //     }
+        // إعادة التعيين بدون أي فجوة
+        if (Math.abs(position) >= totalWidth) {
+            position = 0;
+        }
     
-    //     requestAnimationFrame(animate);
-    // }
+        requestAnimationFrame(animate);
+    }
     
-    // animate();
+    animate();
