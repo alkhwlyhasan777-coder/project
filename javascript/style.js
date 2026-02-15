@@ -107,45 +107,31 @@ mainDropdown.addEventListener("click", () => {
     dropdown.style.display = 'block'
     window.scrollTo(0);
 })
-/////////////////////////////////////
-
-        
+/////////////////////////////////////  
     const track = document.querySelector(".services-track");
     track.innerHTML += track.innerHTML;
-    
     const cards = document.querySelectorAll(".services-track .service");
-    
-    let speed = 1;        // سرعة الحركة
+    let speed = 1;     
     let position = 0;
-    let pauseTime = 1000; // مدة الوقفة
+    let pauseTime = 1000;
     let isPaused = false;
     function animate() {
-    // حساب عرض الكارت الحقيقي + الجاب
-    const gap = 20; // نفس قيمة gap في CSS
+    const gap = 20;
     const cardWidth = cards[0].offsetWidth + ( gap);
-    
     const totalWidth = track.scrollWidth / 2;
-    
-    
         if (!isPaused) {
             position -= speed;
             track.style.transform = `translateX(${position}px)`;
         }
-    
-        // الوقوف عند كل كارت بالظبط
         if (Math.abs(position) % cardWidth < speed && !isPaused) {
             isPaused = true;
-    
             setTimeout(() => {
                 isPaused = false;
             }, pauseTime);
         }
-    
-        // إعادة التعيين بدون أي فجوة
         if (Math.abs(position) >= totalWidth) {
             position = 0;
         }
-    
         requestAnimationFrame(animate);
     }
     
